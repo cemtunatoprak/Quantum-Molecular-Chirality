@@ -8,7 +8,8 @@ folder = Path(__file__).resolve().parent
 mu = 0.10
 m = 0.07
 
-# Assuming magnetic moment in Bohr magnetons
+# Conditional estimate: magnetic moment interpreted in Bohr magnetons.
+# See ../06_Literature_Validation/Validation.md for unit sensitivity.
 alpha = 1 / 137.035999
 m_scaled = m * alpha / 2
 

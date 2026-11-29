@@ -121,7 +121,7 @@ class App:
             ax.set_ylabel('Estimated g_lum (dimensionless)'); self.export_header = ['enantiomer','estimated_g_lum']
             self.export_rows = [[names[i], self.g[i]] for i in selected]
             ax.set_ylim(-max(abs(self.g))*1.25, max(abs(self.g))*1.25)
-            note = 'Estimated luminescence dissymmetry | Equal magnitude, opposite sign.'
+            note = 'Estimated luminescence dissymmetry (Bohr-magneton convention) | Equal magnitude, opposite sign.'
             self.source_note = f'{SOURCE}; P: reported dipoles; M: parity-derived. Estimate assumes magnetic moment in Bohr magnetons; rounded inputs and unit convention limit accuracy.'
         else:
             w = np.linspace(190,390,1500) if original else np.linspace(300,520,1500)
@@ -141,7 +141,7 @@ class App:
                 note = 'CAM-B3LYP/def2-TZVP | 20 singlet transitions per enantiomer. ' + (f'Maximum Δf: {np.max(abs(a[:,3]-b[:,3])):.5g}.' if mode=='Absorption' else f'Opposite R signs: {np.sum(a[:,4]*b[:,4]<0)}/20.')
                 self.source_note = 'ORCA 6.1.1 full TD-DFT; A/B absolute handedness remains unassigned.'
             else:
-                note = 'Electronic emission band | S₁ → S₀ | 372 nm | ' + ('Equivalent emission intensities.' if mode=='Fluorescence' else 'Opposite circular polarization.')
+                note = 'Electronic emission band | S₁ → S₀ | 372 nm [1] | ' + ('Equivalent emission intensities.' if mode=='Fluorescence' else 'Opposite circular polarization.')
                 self.source_note = f'{SOURCE}; P: reported transition; M: parity-derived. Gaussian-broadened electronic band.'
         ax.axhline(0,color='#657780',lw=.8); ax.grid(alpha=.18); ax.set_title(f'[6]Helicene | {mode}', color='#173747', fontsize=15)
         self.info.configure(text=note); self.canvas.draw_idle()
@@ -162,7 +162,7 @@ class App:
         if path:
             with open(path,'w',newline='',encoding='utf-8') as f:
                 writer=csv.writer(f); writer.writerow(self.export_header); writer.writerows(self.export_rows)
-            Path(path+'.source.txt').write_text(self.source_note+f'\nFWHM: {self.fwhm.get():.3f} eV (spectra only).\n',encoding='utf-8')
+            Path(path+'.source.txt').write_text(self.source_note+('' if self.mode.get()=='Dissymmetry' else f'\nFWHM: {self.fwhm.get():.3f} eV')+'\n',encoding='utf-8')
 
     def make_structures(self):
         controls=ttk.Frame(self.struct,padding=10); controls.pack(fill='x')
@@ -214,10 +214,10 @@ SPECTRAL MODELLING
 Gaussian broadening visualizes absorption, ECD, fluorescence and CPL. Emission uses the reported P-[6]helicene transition in Abbate et al. (2014), Table 1, with M values derived by parity symmetry. Dissymmetry estimates use rounded transition dipoles and an assumed magnetic-moment unit convention.
 
 INTERPRETATION
-Ordinary spectra coincide; chiroptical responses reverse sign. The models use electronic bands; vibronic effects require further analysis. A/B absolute handedness and S1 geometry convergence remain unverified. Ground-state frequency verification remains outstanding.
+Ordinary spectra coincide; chiroptical responses reverse sign. The models use electronic bands; vibronic effects require further analysis. A/B absolute handedness is unassigned. No converged independent S1 geometry or ground-state frequency calculation is included.
 
 REFERENCES
-Abbate et al. (2014): 10.1021/jp4105695
+[1] Abbate et al. (2014): 10.1021/jp4105695
 Vibronic coupling (2016): 10.1021/acs.jctc.6b00109
 Chemical Reviews (2025), Figure 15: 10.1021/acs.chemrev.5c00359
 
