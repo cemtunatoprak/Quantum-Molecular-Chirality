@@ -1,0 +1,3 @@
+enantiomer,wavelength_nm,dipole_strength_reported,rotatory_strength_length_reported,rotatory_strength_velocity_reported,electric_dipole_au,magnetic_dipole_au,angle_deg,provenance
+P,372,633,-1.00,-1.12,0.10,0.07,130,Abbate_2014_Table_1
+M,372,633,1.00,1.12,0.10,0.07,50,Symmetry_derived

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# ORCA binary checkpoints and scratch files
+*.tmp
+*.tmp.*
+*.gbw
+*.cis
+*.densities
+*.densitiesinfo
+*.bas[0-9]
+*.lic
+*.hostnames
+# Local installations and archives
+*.exe
+*.dll
+*.zip
+Avogadro2/
+Orca.6.1.1.Win64_msmpi/
+PyMOL-3.1.9_0-Win64-portable-py310/
+# Local inventory and downloaded reference copies
+Repository_Inventory.txt
+Project_File_Inventory.txt
+07_Literature_Validation/*.pdf
+07_Literature_Validation/*.docx
+09_Research_Report/Best Delegate Model UN Practice Placard Set 50 countries.pdf
+# Editors
+.vscode/
+.DS_Store
+Thumbs.db

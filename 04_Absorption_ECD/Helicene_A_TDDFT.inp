@@ -1,0 +1,10 @@
+! CAM-B3LYP def2-TZVP RIJCOSX def2/J TightSCF
+
+%maxcore 2000
+
+%tddft
+  NRoots 20
+  TDA false
+end
+
+* xyzfile 0 1 Helicene_A_OPT.xyz
