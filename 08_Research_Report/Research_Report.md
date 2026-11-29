@@ -2,8 +2,6 @@
 
 ## A Computational Investigation of Electronic Circular Dichroism and Circularly Polarized Luminescence
 
-**TKS Build · ChiralSpectra**
-
 ### Abstract
 
 [6]Helicene provides a molecular model for studying the relationship between geometry and chiroptical response. Two mirror-related structures were independently optimized with r2SCAN-3c density functional theory (DFT), followed by frontier orbital analysis and full time-dependent DFT (TD-DFT) at the CAM-B3LYP/def2-TZVP level. The optimized electronic energies differ by 2.5339 × 10⁻⁸ Eh; the HOMO–LUMO gaps differ by 0.0001 eV. The 20 corresponding electronic transitions have a maximum excitation-energy difference of 0.000028 eV, and every ECD rotatory strength reverses sign. Gaussian-broadened emission models [1] extend the symmetry analysis to fluorescence and circularly polarized luminescence (CPL). ChiralSpectra integrates these data into an interactive molecular spectroscopy application.
