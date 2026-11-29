@@ -23,8 +23,9 @@ PyMOL-3.1.9_0-Win64-portable-py310/
 # Local inventory and downloaded reference copies
 Repository_Inventory.txt
 Project_File_Inventory.txt
-07_Literature_Validation/*.pdf
-07_Literature_Validation/*.docx
+download
+06_Literature_Validation/*.pdf
+06_Literature_Validation/*.docx
 09_Research_Report/Best Delegate Model UN Practice Placard Set 50 countries.pdf
 # Editors
 .vscode/

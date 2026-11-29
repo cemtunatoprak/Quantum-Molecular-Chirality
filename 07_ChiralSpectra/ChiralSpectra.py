@@ -1,6 +1,6 @@
 """ChiralSpectra: interactive [6]helicene spectroscopy explorer.
 Interactive visualization of electronic transitions and chiroptical spectra.
-Run from the 08_ChiralSpectra folder of the project, or pass --root PATH.
+Run from the 07_ChiralSpectra folder of the project, or pass --root PATH.
 """
 import argparse
 import csv
@@ -44,7 +44,7 @@ def parse_orca(path):
 
 def load_data(root):
     td = root / '04_Absorption_ECD'
-    em = root / '06_Fluorescence_CPL'
+    em = root / '05_Fluorescence_CPL'
     original = [parse_orca(td / f'Helicene_{x}_TDDFT.out') for x in 'AB']
     with (em / 'Literature_Emission_Data.csv').open(newline='', encoding='utf-8-sig') as f:
         entries = {r['enantiomer']: r for r in csv.DictReader(f)}
