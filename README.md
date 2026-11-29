@@ -66,4 +66,4 @@ Emission modelling uses Abbate et al. (2014), Table 1, for P-[6]helicene, with M
 
 ## References
 
-See [References.md](06_Literature_Validation/References.md) for the three scientific references and access links.
+See [References.md](06_Literature_Validation/References.md) for the scientific references and access links.
