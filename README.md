@@ -2,7 +2,7 @@
 
 **ChiralSpectra — an interactive [6]helicene spectroscopy explorer**
 
-A TKS Build investigating how molecular handedness influences electronic structure and optical response. The model system is the pair of mirror-related [6]helicene (C₂₆H₁₆) enantiomers.
+A project investigating how molecular handedness influences electronic structure and optical response. The model system is the pair of mirror-related [6]helicene (C₂₆H₁₆) enantiomers.
 
 ## Research findings
 
