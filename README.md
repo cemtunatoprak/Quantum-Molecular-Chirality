@@ -2,7 +2,7 @@
 
 **Quantum Mechanical Modelling of Molecular Chirality: A Computational Investigation of Electronic Circular Dichroism and Circularly Polarized Luminescence**
 
-This TKS Build examines how the handedness of [6]helicene (C₂₆H₁₆) affects its electronic structure and optical response. The study combines ground-state DFT, TD-DFT, molecular orbital analysis and electronic spectral modelling.
+This project examines how the handedness of [6]helicene (C₂₆H₁₆) affects its electronic structure and optical response. The study combines ground-state DFT, TD-DFT, molecular orbital analysis and electronic spectral modelling.
 
 ## Results
 
